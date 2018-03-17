@@ -10,3 +10,11 @@
 | :---           | 
 | Vytvoření [Dokumentu Požadavků Specifikace](https://docs.google.com/document/d/1Zjbp7bGH47c898Wqh4ekAfTrE5cMftq7owQ6yj5D9u4/edit?usp=sharing) verze 1.0.0 na základě Game Design Dokumentu|
 |_Počet hodin: 2_|
+
+
+***
+
+| **17.03.2018** | 
+| :---           | 
+| Předběžný přibližný rozpis termínů |
+|_Počet hodin: ???_|
