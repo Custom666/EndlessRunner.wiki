@@ -16,5 +16,5 @@
 
 | **17.03.2018** | 
 | :---           | 
-| Předběžný přibližný rozpis termínů |
-|_Počet hodin: ???_|
+| Předběžný přibližný rozpis termínů projektu v samostatném souboru [zde](https://drive.google.com/open?id=1UDXX5eEn0qhOpJoex5K5SCxPK8CX_X94) |
+|_Počet hodin: 4_|
