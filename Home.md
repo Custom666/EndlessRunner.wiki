@@ -1,1 +1,2 @@
-Welcome to the EndlessRunner wiki!
+# Welcome to the EndlessRunner wiki!
+
