@@ -4,4 +4,4 @@ Jednotlivé odkazy na dokumenty:
 * [Game Design Dokument](https://docs.google.com/document/d/1N7SBtpqer5LR3w92X-8glYxdj3xeBvtRgJM0FM5zLxc/edit?usp=sharing)
 * [Specifikace Požadavků](https://docs.google.com/document/d/1Zjbp7bGH47c898Wqh4ekAfTrE5cMftq7owQ6yj5D9u4/edit?usp=sharing)
 * [Uživatelská Dokumentace](https://docs.google.com/document/d/1fl2EM3-wGcZ-WXRgdElDteii_EZNUm2laB-IhTVP7I8/edit?usp=sharing)
-* [WBS](https://drive.google.com/open?id=1MQ4eEwsuObz9VmfgttnEZwFS1ePYigsJ)
+* [WBS+Gantt](https://drive.google.com/open?id=1MQ4eEwsuObz9VmfgttnEZwFS1ePYigsJ)
