@@ -32,5 +32,5 @@
 
 | **06.04.2018** | 
 | :---           | 
-| Vytvoření tabulky shrnující potřebné assety a přidání odkazu na ní do Game Design Documentu sekce "Potřebné výtvarné prvky (Assety)". |
+| Vytvoření [tabulky ](https://drive.google.com/open?id=1xCGvmqhvJmDlws5BX69lFjEDbAZTRYo-nuvHU22ZLA0)shrnující potřebné assety a přidání odkazu na ní do [Game Design Documentu](https://drive.google.com/open?id=1N7SBtpqer5LR3w92X-8glYxdj3xeBvtRgJM0FM5zLxc) sekce "Potřebné výtvarné prvky (Assety)". |
 |_Počet hodin: 5_|
