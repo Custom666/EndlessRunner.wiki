@@ -18,3 +18,11 @@
 | :---           | 
 | Předběžný přibližný rozpis termínů projektu v samostatném souboru [zde](https://drive.google.com/open?id=1iQFNxcBrqJq5WlZx7v7F1kE1q5rBQ9SK) |
 |_Počet hodin: 4_|
+
+
+***
+
+| **05.04.2018** | 
+| :---           | 
+| Proběhl workshop jehož výsledkem byl návrh úvodní scénky při spuštění hry. |
+|_Počet hodin: 5_|
