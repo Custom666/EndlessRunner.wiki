@@ -26,3 +26,11 @@
 | :---           | 
 | Proběhl workshop jehož výsledkem byl návrh úvodní scénky při spuštění hry. |
 |_Počet hodin: 5_|
+
+
+***
+
+| **06.04.2018** | 
+| :---           | 
+| Vytvoření tabulky shrnující potřebné assety a přidání odkazu na ní do Game Design Documentu sekce "Potřebné výtvarné prvky (Assety)". |
+|_Počet hodin: 5_|
