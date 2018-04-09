@@ -24,7 +24,7 @@
 
 | **05.04.2018** | 
 | :---           | 
-| Proběhl workshop jehož výsledkem byl návrh úvodní scénky při spuštění hry. |
+| Proběhl workshop jehož výsledkem byl návrh ["storyboardu"](https://drive.google.com/open?id=1YQtIZ8vRbdsDX5oCAh_wzEFsKDV9DKS3) při spuštění hry. |
 |_Počet hodin: 5_|
 
 
