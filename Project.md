@@ -6,3 +6,4 @@ Jednotlivé odkazy na dokumenty:
 * [Uživatelská Dokumentace](https://docs.google.com/document/d/1fl2EM3-wGcZ-WXRgdElDteii_EZNUm2laB-IhTVP7I8/edit?usp=sharing)
 * [WBS+Gantt](https://drive.google.com/open?id=1MQ4eEwsuObz9VmfgttnEZwFS1ePYigsJ)
 * [OOD](https://drive.google.com/open?id=1NqbNAbNmeCVtOo5UT32HlwVnOGbYHYwDIAzqsD4SnYI)
+* [Návrh způsobu testování](https://drive.google.com/open?id=1j55nmzQ2VgH6Ms7Iex0gbq6u5etxj6Dsw63O7XvVKZ4)
