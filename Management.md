@@ -42,3 +42,10 @@
 | :---           | 
 | Vytvoření [Objektového návrhu aplikace](https://drive.google.com/open?id=1NqbNAbNmeCVtOo5UT32HlwVnOGbYHYwDIAzqsD4SnYI). |
 |_Počet hodin: 2_|
+
+***
+
+| **23.04.2018** | 
+| :---           | 
+| Vytvoření [Návrhu způsobu testování](https://drive.google.com/open?id=1j55nmzQ2VgH6Ms7Iex0gbq6u5etxj6Dsw63O7XvVKZ4). |
+|_Počet hodin: 3_|
