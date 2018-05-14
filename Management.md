@@ -54,6 +54,14 @@
 
 | **07.05.2018** | 
 | :---           | 
-| Testovací protokol |
+| Testovací protokol jednotkových testů |
 | Jednotkové testy jsou k dispozici v adresáři Prototype/Tests. Jejich výsledek je dle očekávání uspokojivý a v současném stavu neodhalily žádnou chybu. Nicméně jsou skvělou oporou pro další vývoj, jelikož jejich spuštění nezabere ani minutu a testují základní navržené scénáře. |
-|_Počet hodin: 3_|
+|_Počet hodin: 5_|
+
+***
+
+| **14.05.2018** | 
+| :---           | 
+| Testovací protokol funkcionálních testů |
+| Funkcionální testy (respektive viz. tabulku v [Návrhu způsobu testování](https://drive.google.com/open?id=1j55nmzQ2VgH6Ms7Iex0gbq6u5etxj6Dsw63O7XvVKZ4) odhalily zásadní problém v nesrozumitelném ovládání (konkrétně druhý a třetí bod tabulky). Problém tkví v neznalosti ovládání a jeho řešení je prozatím ve fázi návrhu. Navíc se zjistilo, že rychlost dopadu hráče při skoku a jeho výška by měla být závislá na rychlosti rotace planety. Tento problém nesouvisí s navrženými funkcionálními testy, ale jeho řešení je tak prosté, že byl vyřešen.  |
+|_Počet hodin: 10_|
