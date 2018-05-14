@@ -49,3 +49,11 @@
 | :---           | 
 | Vytvoření [Návrhu způsobu testování](https://drive.google.com/open?id=1j55nmzQ2VgH6Ms7Iex0gbq6u5etxj6Dsw63O7XvVKZ4). |
 |_Počet hodin: 3_|
+
+***
+
+| **07.05.2018** | 
+| :---           | 
+| Testovací protokol |
+| Jednotkové testy jsou k dispozici v adresáři Prototype/Tests. Jejich výsledek je dle očekávání uspokojivý a v současném stavu neodhalily žádnou chybu. Nicméně jsou skvělou oporou pro další vývoj, jelikož jejich spuštění nezabere ani minutu a testují základní navržené scénáře. |
+|_Počet hodin: 3_|
